@@ -1,0 +1,5 @@
+{
+  "name": "Re-Unify: An Emotional Embrace",
+  "description": "An application that takes a childhood and an adulthood photo of the same person and uses Gemini to generate a new, realistic image where both versions are emotionally hugging each other.",
+  "requestFramePermissions": []
+}
